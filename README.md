@@ -10,7 +10,7 @@
 
 I started with telecom data pipelines in 2015 and have worked on generative AI for the last 3.5+ years. Most of that work sits around the model: who may read which document, what a call costs, and what an agent is not allowed to do.
 
-## What I'm building: Outbound
+## What I'm building currently: Outbound
 
 [Outbound](https://thehumanfriend.com/outbound/) finds companies that fit your brief, researches each one and writes a short first note. It works for people looking for customers and for people looking for a job. It never sends anything: you approve a note, and it appears as a draft in your own mailbox.
 
