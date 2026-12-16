@@ -3,7 +3,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/header-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/header-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-wide-dark.svg">
-  <img src="assets/header-wide-light.svg" width="100%" alt="Rahul Tripathi, Generative AI Architect. I design LLM platforms and agent systems, and take them to production. Drawn as an agent run with five steps: experience, 10+ years in software and data; merged upstream, LangChain 14, Pebblo 16, CORTX 85; shipped systems, agents, RAG, NL-to-SQL and self-hosted LLMs; Outbound, my product, in invite-only alpha; contact, open to remote architect roles and advisory.">
+  <img src="assets/header-wide-light.svg" width="100%" alt="Rahul Tripathi, Generative AI Architect. I design LLM platforms and agent systems, and take them to production. Contributor to LangChain and Pebblo, past maintainer of Seagate cortx-utils, maker of Outbound. Drawn as an agent run with five steps: experience, 10+ years in software and data; merged upstream, LangChain 14, Pebblo 16, CORTX 85; shipped systems, agents, RAG, NL-to-SQL and self-hosted LLMs; Outbound, my product, in invite-only alpha; contact, open to remote architect roles and advisory.">
 </picture></p>
 
 **[thehumanfriend.com](https://thehumanfriend.com/)** &nbsp;·&nbsp; [Blog](https://thehumanfriend.com/blog/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rahult18/) &nbsp;·&nbsp; [hello@thehumanfriend.com](mailto:hello@thehumanfriend.com) &nbsp;·&nbsp; [Book a call](https://calendly.com/rahul-psit-ec/new-meeting)
@@ -43,6 +43,8 @@ A RAG app copies documents into a vector store and forgets who was allowed to re
 | [Pebblo](https://github.com/daxa-ai/pebblo/pulls?q=is%3Apr+author%3Arahul-trip+is%3Amerged) | 16 | Sample apps, server logging, linting and docs for Daxa's data governance layer |
 | [langchain-google](https://github.com/langchain-ai/langchain-google/pulls?q=is%3Apr+author%3Arahul-trip+is%3Amerged) | 2 | Authorized identities ([#110](https://github.com/langchain-ai/langchain-google/pull/110)) and owner, source and size metadata ([#179](https://github.com/langchain-ai/langchain-google/pull/179)) in `GoogleDriveLoader` |
 | [Seagate CORTX](https://github.com/Seagate/cortx-utils/pulls?q=is%3Apr+author%3Arahul-tripathi-git+is%3Amerged) | 85 | MessageBus, ConfStore and core utilities across five repositories (77 PRs are in `cortx-utils`), from my [earlier account](https://github.com/rahul-tripathi-git) |
+
+**I was also a maintainer of [Seagate/cortx-utils](https://github.com/Seagate/cortx-utils)**, the shared library behind Seagate's open-source CORTX object storage. Besides my own 77 PRs there, I [reviewed 186 from other people](https://github.com/Seagate/cortx-utils/pulls?q=is%3Apr+reviewed-by%3Arahul-tripathi-git+-author%3Arahul-tripathi-git) and merged 26 of theirs. The repository is now archived.
 
 My own small library is [llmkit](https://github.com/rahul-trip/llmkit): LangChain helpers that make switching models a config change, with optional Phoenix tracing.
 

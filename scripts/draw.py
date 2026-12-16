@@ -94,7 +94,8 @@ def header(theme) -> None:
     t = THEMES[theme]
     body = [MONO.draw("GENERATIVE AI ARCHITECT", 40, 66, 12, t["accent"], 1.4), SERIF.draw("Rahul Tripathi", 38, 124, 50, t["text"], -0.6)]
     body += [SERIF.draw(line, 40, 182 + 33 * i, 25, t["text"]) for i, line in enumerate(HEADLINE)]
-    body += [SANS.draw("Contributor to LangChain and Pebblo.", 40, 296, 15, t["muted"]), SANS.draw("Maker of Outbound.", 40, 319, 15, t["muted"])]
+    body += [SANS.draw("Contributor to LangChain and Pebblo.", 40, 296, 15, t["muted"]), SANS.draw("Past maintainer of Seagate cortx-utils.", 40, 319, 15, t["muted"]),
+             SANS.draw("Maker of Outbound.", 40, 342, 15, t["muted"])]
     save("header", "wide", theme, 900, 388, body + run_tree(t, 492, 23, 380))
     body = [MONO.draw("GENERATIVE AI ARCHITECT", 26, 48, 12, t["accent"], 1.4), SERIF.draw("Rahul Tripathi", 24, 100, 45, t["text"], -0.5)]
     body += [SERIF.draw(line, 26, 148 + 32 * i, 25, t["text"]) for i, line in enumerate(HEADLINE)]
