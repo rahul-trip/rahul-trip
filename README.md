@@ -52,6 +52,8 @@ A RAG app copies documents into a vector store and forgets who was allowed to re
 
 My own small library is [llmkit](https://github.com/rahul-trip/llmkit): LangChain helpers that make switching models a config change, with optional Phoenix tracing.
 
+For fun, I built [Bangalore Rush](https://www.roblox.com/games/77400864819073/), a Roblox street racer set in a future Bengaluru, in a few days with AI agents doing the hands-on work: Claude Code, plus the Roblox Studio, Blender and Stitch MCP servers. [Code](https://github.com/rahul-trip/Roblox-Bengalore-Rush-).
+
 ## Built at work
 
 That code is private, so here is the short version. The [case studies](https://thehumanfriend.com/#systems) have the architecture and trade-offs.
