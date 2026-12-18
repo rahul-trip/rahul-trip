@@ -6,7 +6,7 @@
   <img src="assets/header-wide-light.svg" width="100%" alt="Rahul Tripathi, Generative AI Architect. I design LLM platforms and agent systems, and take them to production. Contributor to LangChain and Pebblo, past maintainer of Seagate cortx-utils, maker of Outbound. Drawn as an agent run with five steps: experience, 10+ years in software and data; merged upstream, LangChain 14, Pebblo 16, CORTX 85; shipped systems, agents, RAG, NL-to-SQL and self-hosted LLMs; Outbound, my product, in invite-only alpha; contact, open to remote architect roles and advisory.">
 </picture></p>
 
-**[thehumanfriend.com](https://thehumanfriend.com/)** &nbsp;·&nbsp; [Blog](https://thehumanfriend.com/blog/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rahult18/) &nbsp;·&nbsp; [hello@thehumanfriend.com](mailto:hello@thehumanfriend.com) &nbsp;·&nbsp; [Book a call](https://calendly.com/rahul-psit-ec/new-meeting)
+**[thehumanfriend.com](https://thehumanfriend.com/)** &nbsp;·&nbsp; [Blog](https://thehumanfriend.com/blog/) &nbsp;·&nbsp; [Resume](https://thehumanfriend.com/Rahul-Tripathi-Resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rahult18/) &nbsp;·&nbsp; [hello@thehumanfriend.com](mailto:hello@thehumanfriend.com) &nbsp;·&nbsp; [Book a call](https://calendly.com/rahul-psit-ec/new-meeting)
 
 I started with telecom data pipelines in 2015 and have worked on generative AI for the last 3.5+ years. Most of that work sits around the model: who may read which document, what a call costs, and what an agent is not allowed to do.
 
