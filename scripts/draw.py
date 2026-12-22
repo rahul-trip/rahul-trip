@@ -77,7 +77,7 @@ def run_tree(t, x, y, w) -> list[str]:
     """The profile as one agent run: a root, then each step with what it returned."""
     out = [box(x, y, w, 342, 10, t["card"], t["line"])]
     c, cw = chip(t, "run", x + 20, y + 35)
-    out += [c, MONO.draw("hire_rahul_tripathi", x + 20 + cw + 10, y + 35, 13.5, t["text"])]
+    out += [c, MONO.draw("rahul_tripathi", x + 20 + cw + 10, y + 35, 13.5, t["text"])]
     stem, top = x + 29, y + 49
     last = y + 80 + 54 * (len(STEPS) - 1) - 4
     out.append(f'<path d="M{stem} {top}V{last}" stroke="{t["line"]}" stroke-width="1.5" fill="none"/>')
